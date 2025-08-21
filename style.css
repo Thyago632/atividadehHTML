@@ -1,0 +1,36 @@
+/* Estilo da primeira parte */
+.primeira {
+  background-color: rgb(87, 139, 236);
+  /* cor de fundo */
+  color: rgb(250, 248, 248);
+  /* cor do texto */
+  padding: 10px;
+  /* espaço interno */
+  border-radius: 8px;
+  /* cantos arredondados */
+}
+
+/* Estilo da caixa de texto */
+.escreva input {
+  background-color: #fffffff8;
+  /* cor de fundo */
+
+
+}
+
+/* Estilo do botão */
+.clica button {
+  background-color: rgba(35, 128, 7, 0.568);
+  /* fundo */
+  color: white;
+  /* texto */
+  padding: 8px 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
+.clica button:hover {
+  background-color: rgb(255, 3, 3);
+}
